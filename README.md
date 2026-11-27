@@ -1,8 +1,7 @@
 ![foreignWebsite-v1](./.github/readme-logo.png)
 
-<h2 align="center">sealWebsite (v1)</h2>
 
----
+<h1 align="center">sealWebsite (v1)</h1>
 
 > "(...) I needed to make a very simple claim to my own humanity again."
 
@@ -11,6 +10,8 @@ This website is intended to be used as a simple, fast-loading portfolio landing 
 A full React-based version (`v2`) is planned.
 
 🦭 **Live Site:** [foreignseal.com](https://foreignseal.com/)
+
+---
 
 ### Show-off
 _What do I want to show with this project?_
