@@ -1,7 +1,7 @@
 ![foreignWebsite-v1](./.github/readme-logo.png)
 
 
-<h1 align="center">sealWebsite (v1)</h1>
+<h1 align="center">foreignWebsite (v1)</h1>
 
 > "(...) I needed to make a very simple claim to my own humanity again."
 
