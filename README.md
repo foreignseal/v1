@@ -16,5 +16,9 @@ A full React-based version (`v2`) is planned.
 ### Show-off
 _What do I want to show with this project?_
 
-- **HTML & CSS Knowledge:** This project shows my knowledge of HTML and CSS. Never lose the basics!
-- **jQuery:** Even thougth I'm still learning jQuery, I think I should show how I handle it and what I know about it!
+- **Back to basics (HTML & CSS):** Styled like a 90s desktop OS (and a phone home screen on mobile) using plain CSS variables and flexbox—no UI libraries.
+- **Learning jQuery:** Used jQuery to handle opening/closing the folder windows, updating the taskbar, copying my Discord tag, and injecting the window buttons so I didn't have to repeat them in the HTML.
+- **Mini-programs (`launcher.seally`):** A small "extras" folder with 3 dumb/fun JS experiments:
+  - `seal_feeder.exe`: A little ASCII seal clicker counter.
+  - `display.cpl`: Changes the desktop background color.
+  - `DO_NOT_OPEN.bat`: Spawns multiplying `FISH.EXE` popups with bubble sound effects until the "OS" crashes into a fake Blue Screen of Death and reboots.

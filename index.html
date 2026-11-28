@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>foreignSeal.com</title>
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/gif" href="https://em-content.zobj.net/source/softbank/172/fish_1f41f.gif" />
+
+  <meta name="author" content="Ismael 'foreignSeal' Sampaio" />
+  <meta name="description" content="A small portfolio website." />
+  <meta property="og:description" content="A small portfolio website." />
+  <meta property="og:title" content="foreignSeal.com (v1)" />
+  <meta property="og:image" content="https://github.com/foreignseal.png" />
+  <meta property="og:url" content="https://foreignseal.com" />
 </head>
 <body>
   <!-- OBJECTIVE:
@@ -12,65 +20,177 @@
    thus hidding or displaying the content of each section.
   -->
 
+  <!--     HOME SCREEN     -->
+  <nav id="home-screen">
+    <button class="app-icon" data-target="#hero">
+      <div class="icon-square square-blue"></div>
+      <span>Profile</span>
+    </button>
+    <button class="app-icon" data-target="#socials">
+      <div class="icon-square square-green"></div>
+      <span>Socials</span>
+    </button>
+    <button class="app-icon" data-target="#projects">
+      <div class="icon-square square-yellow"></div>
+      <span>Projects</span>
+    </button>
+    <button class="app-icon" data-target="#extras">
+      <div class="icon-square square-white"></div>
+      <span>(Do Not Open)</span> <!-- Need a better name -->
+    </button>
+  </nav>
+
+  
+  <!--     FOLDERS     -->
   <!-- FOLDER 1: Profile -->
   <!-- Should contain information about me and my background -->
-  <div id="hero" class="window active-window">
+  <div id="hero" class="window">
     <div class="title-bar">
       <span class="title-bar-text">0:\foreignSeal\profile.seally</span>
-      <div class="title-bar-controls">
-        <button class="btn-minimize">_</button>
-        <button class="btn-close">X</button>
-      </div>
-      <div class="window-body">
-        <img src="https://github.com/foreignseal.png" alt="foreignSeal" />
-        <h1>Ismael "foreignSeal" Sampaio</h1>
-        <p>22 years old (Portuguese)</p>
-        <p>Software Developer</p>
+    </div>
+    <div class="window-body">
+      <img src="https://github.com/foreignseal.png" alt="foreignSeal" />
+      <h1>Ismael "foreignSeal" Sampaio</h1>
+      <p>22 years old (Portuguese)</p>
+      <p>Software Developer</p>
+
+      <div class="system-specs">
+        <p><strong>[SYSTEM SPECIFICATIONS]</strong></p>
+        <p><strong>OS:</strong> SealOS v1.0 (x86_90s)</p>
+        <p><strong>Location:</strong> Portugal</p>
+        <p><strong>Game Dev:</strong> C# (Unity, Godot), C++ (Unreal Engine)</p>
+        <p><strong>Web Stack:</strong> HTML, CSS, JavaScript, jQuery, React</p>
+        <p><strong>Other / Basics:</strong> Java, SQL, Git</p>
+        <p><strong>Status:</strong> l00king for the next big thing!</p>
       </div>
     </div>
   </div>
+
+
 
   <!-- FOLDER 2: Socials -->
   <div id="socials" class="window">
     <div class="title-bar">
       <span class="title-bar-text">0:\foreignSeal\socials.seally</span>
-      <div class="title-bar-controls">
-        <button class="btn-minimize">_</button>
-        <button class="btn-close">X</button>
+    </div>
+    <div class="window-body">
+      <p class="folder-desc">Select a connection protocol:</p>
+      <div class="socials-list">
+        <!-- GitHub -->
+        <a href="https://github.com/foreignseal" target="_blank" class="btn-90s social-item">
+          <img src="https://static.wikia.nocookie.net/logopedia/images/e/e5/GitHub_OctoCat_2012.svg/revision/latest?cb=20260312131815" referrerpolicy="no-referrer" alt="GitHub" class="social-logo" />
+          <span>GitHub</span>
+        </a>
+
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/ismael-sampaio/" target="_blank" class="btn-90s social-item">
+          <img src="https://static.wikia.nocookie.net/logopedia/images/8/81/Linkedin_Oldest_Icon.png/revision/latest?cb=20250704112506" referrerpolicy="no-referrer" alt="LinkedIn" class="social-logo" />
+          <span>LinkedIn</span>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://instagram.com/flyme2th3moon" target="_blank" class="btn-90s social-item">
+          <img src="https://static.wikia.nocookie.net/logopedia/images/0/0c/Instagram_2010.png/revision/latest?cb=20181031105513" referrerpolicy="no-referrer" alt="Instagram" class="social-logo" />
+          <span>Instagram</span>
+        </a>
+
+        <!-- Discord -->
+        <button id="btn-copy-discord" data-discord="metrodoporto" class="btn-90s social-item">
+          <img src="https://static.wikia.nocookie.net/logopedia/images/2/24/DiscordPlaceholderLogo.png/revision/latest?cb=20250814210658" referrerpolicy="no-referrer" alt="Discord" class="social-logo" />
+          <span id="discord-text">Discord (Click to copy)</span>
+        </button>
+
+        <!-- Email -->
+        <a href="mailto:goodnight.isma@gmail.com" class="btn-90s social-item">
+          <img src="https://static.wikia.nocookie.net/logopedia/images/a/ae/Android_2065_Mail.png/revision/latest?cb=20260611020919" referrerpolicy="no-referrer" alt="Email" class="social-logo" />
+          <span>Email</span>
+        </a>
       </div>
-      <div class="window-body">
-      </div>
+    </div>
   </div>
-  
+
+
   <!-- FOLDER 3: Projects -->
   <div id="projects" class="window">
     <div class="title-bar">
       <span class="title-bar-text">0:\foreignSeal\FINAL_very_final_drafts.seally</span>
-      <div class="title-bar-controls">
-        <button class="btn-minimize">_</button>
-        <button class="btn-close">X</button>
+    </div>
+    <div class="window-body">
+      <div class="projects-grid">
+        <a href="https://github.com/foreignseal/v1" target="_blank" class="project-card">
+          <div class="project-thumb"></div>
+          <h3 class="project-title">v1</h3>
+          <p class="project-sub">HTML, CSS, JS (+ jQuery)</p>
+        </a>
       </div>
-      <div class="window-body">
-      </div>
+    </div>
   </div>
 
+
+
   <!-- FOLDER 4: Extras -->
-  <!-- This is designed to show off small extras that I later decide on -->
   <div id="extras" class="window">
     <div class="title-bar">
-      <span class="title-bar-text">0:\foreignSeal\games.seally</span>
-      <div class="title-bar-controls">
-        <button class="btn-minimize">_</button>
-        <button class="btn-close">X</button>
+      <span class="title-bar-text">1:\games\launcher.seally</span>
+    </div>
+    <div class="window-body">
+      <p class="folder-desc">Choose an executable to run:</p>
+
+      <div class="extras-menu">
+        <button class="btn-90s extra-btn" data-extra="#extra-feeder">[EXE] seal_feeder.exe</button>
+        <button class="btn-90s extra-btn" data-extra="#extra-theme">[CPL] display.cpl</button>
+        <button class="btn-90s extra-btn" data-extra="#extra-virus">[!] DO_NOT_OPEN.bat</button>
       </div>
-      <div class="window-body">
+
+      <div id="extra-feeder" class="extra-panel">
+        <h3>// Seal Feeder v1.0</h3>
+        <pre id="seal-ascii">( o_o )  &lt;><</pre>
+        <p id="seal-mood">Status: Hungry...</p>
+        <p>Fish fed: <strong id="fish-count">0</strong></p>
+        <button id="btn-feed" class="btn-90s">Toss a Fish [&lt;><]</button>
       </div>
+
+      <div id="extra-theme" class="extra-panel">
+        <h3>// Control Panel: Wallpaper</h3>
+        <div class="theme-buttons">
+          <button class="btn-90s theme-pick" data-color="#008080">Classic Teal</button>
+          <button class="btn-90s theme-pick" data-color="#1a202c">Midnight</button>
+          <button class="btn-90s theme-pick" data-color="#0f380f">CRT Green</button>
+          <button class="btn-90s theme-pick" data-color="#553c9a">Cyber Purple</button>
+        </div>
+      </div>
+
+      <div id="extra-virus" class="extra-panel">
+        <h3>[!] SYSTEM WARNING [!]</h3>
+        <p>CRITICAL: Do not execute this batch file!</p>
+        <button id="btn-spawn-seal" class="btn-90s">Run seal_invasion.exe</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- BSOD Reboot -->
+  <div id="reboot-screen">
+    <div class="reboot-box">
+      <p class="bsod-title">SealOS</p>
+      <p>A fatal exception 0E has occurred at 0028:C0011E36 in VXD SEAL(01).</p>
+      <p>MEMORY OVERFLOW: TOO MANY SEALS ON DESKTOP (128/128).</p>
+      <p id="reboot-status">Rebooting system in 3...</p>
+    </div>
   </div>
 
   <!-- FOOTER -->
-  <!-- Should look like an OS, preferably Windows-like (or Linux) and Android-like on Mobile -->
   <footer>
-    <p>&copy; 2026 foreignSeal &bull; v1</p>
+    <div class="taskbar-left">
+      <button id="home-btn">[SealOS]</button>
+    </div>
+
+    <div class="taskbar-center">
+      <span id="active-task">Desktop</span>
+    </div>
+
+    <div class="taskbar-right">
+      <span id="clock">00:00</span>
+    </div>
   </footer>
 
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
