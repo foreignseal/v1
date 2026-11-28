@@ -18,7 +18,7 @@ _What do I want to show with this project?_
 
 - **Back to basics (HTML & CSS):** Styled like a 90s desktop OS (and a phone home screen on mobile) using plain CSS variables and flexbox—no UI libraries.
 - **Learning jQuery:** Used jQuery to handle opening/closing the folder windows, updating the taskbar, copying my Discord tag, and injecting the window buttons so I didn't have to repeat them in the HTML.
-- **Mini-programs (`launcher.seally`):** A small "extras" folder with 3 dumb/fun JS experiments:
-  - `seal_feeder.exe`: A little ASCII seal clicker counter.
+- **Mini-programs (`launcher.seally`):** A small "extras" folder with 3 dumb JS experiments:
+  - `seal_feeder.exe`: A little ASCII seal clicker counter. (Click counter)
   - `display.cpl`: Changes the desktop background color.
   - `DO_NOT_OPEN.bat`: Spawns multiplying `FISH.EXE` popups with bubble sound effects until the "OS" crashes into a fake Blue Screen of Death and reboots.
